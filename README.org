@@ -1,0 +1,9 @@
+#+TITLE: Learning Catalog
+
+个人待学习资料清单，持续收集各领域值得阅读、观看和实践的书籍、论文、文章、课程与演讲。
+
+每份资料作为一个 Org TODO 条目，完成后使用 =C-c C-t= 切换为 DONE。
+
+* 主题目录
+
+- [[file:personal-computing/README.org][个人计算（Personal Computing）]]
