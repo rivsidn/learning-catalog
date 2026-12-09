@@ -1,0 +1,11 @@
+#+TITLE: 网络与路由
+
+* OpenWrt
+
+** TODO [[https://openwrt.org/docs/guide-quick-start/start][OpenWrt 官方快速入门]]
+
+了解设备支持情况、安装前准备和首次使用。
+
+** TODO [[https://openwrt.org/docs/guide-user/start][OpenWrt 官方用户指南]]
+
+按需学习网络、无线、系统管理与故障排查，并记录实际配置过程。
